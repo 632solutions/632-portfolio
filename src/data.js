@@ -55,7 +55,7 @@ export const TEAM = [
     skills: ['Figma', 'Prototyping', 'User Research', 'Design Systems'],
     colorDark:  '#ff6b6b',
     colorLight: '#e85d4a',
-    avatar: '/img/misty.png',
+    avatar: `${import.meta.env.BASE_URL}img/misty.png`,
   },
   {
     id: 2,
@@ -66,7 +66,7 @@ export const TEAM = [
     skills: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
     colorDark:  '#4ecdc4',
     colorLight: '#2bb5ac',
-    avatar: '/img/dio.png',
+    avatar: `${import.meta.env.BASE_URL}img/dio.png`,
   },
   {
     id: 3,
@@ -77,7 +77,7 @@ export const TEAM = [
     skills: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
     colorDark:  '#ffd93d',
     colorLight: '#c49010',
-    avatar: '/img/nerlin.png',
+    avatar: `${import.meta.env.BASE_URL}img/nerlin.png`,
   },
   {
     id: 4,
@@ -88,7 +88,7 @@ export const TEAM = [
     skills: ['PostgreSQL', 'MySQL', 'NoSQL', 'Redis'],
     colorDark:  '#74c0fc',
     colorLight: '#1a7fc4',
-    avatar: '/img/rona.png',
+    avatar: `${import.meta.env.BASE_URL}img/rona.png`,
   },
   {
     id: 5,
@@ -99,7 +99,7 @@ export const TEAM = [
     skills: ['Agile', 'Scrum', 'Notion', 'ClickUp'],
     colorDark:  '#f9a8d4',
     colorLight: '#c0386a',
-    avatar: '/img/hazel.png',
+    avatar: `${import.meta.env.BASE_URL}img/hazel.png`,
   },
   {
     id: 6,
@@ -110,7 +110,7 @@ export const TEAM = [
     skills: ['Node.js', 'PHP', 'Python', 'Laravel'],
     colorDark:  '#6bcb77',
     colorLight: '#2d8f3a',
-    avatar: '/img/alvin.png',
+    avatar: `${import.meta.env.BASE_URL}img/alvin.png`,
   },
 ]
 
