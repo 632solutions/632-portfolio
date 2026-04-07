@@ -13,7 +13,7 @@ export default function Footer({ scrollTo }) {
             <button onClick={() => scrollTo('home')} style={{ background: 'none', border: 'none', cursor: 'pointer', fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: '26px', backgroundImage: T.grad, WebkitBackgroundClip: 'text', backgroundClip: 'text', WebkitTextFillColor: 'transparent', color: 'transparent', display: 'inline-block', marginBottom: '6px' }}>
               6:32 Solutions
             </button>
-            <p style={{ fontFamily: "'DM Mono',monospace", fontSize: '11px', color: T.textDim, letterSpacing: '.08em' }}>Building digital products that matter</p>
+            <p style={{ fontFamily: "'DM Mono',monospace", fontSize: '11px', color: T.textDim, letterSpacing: '.08em' }}>Engineering Web Solutions That Are Fast, <br />Scalable, and User-Focused</p>
           </div>
 
           <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
@@ -25,7 +25,7 @@ export default function Footer({ scrollTo }) {
           </div>
 
           <div style={{ display: 'flex', gap: '.75rem' }}>
-            {['GitHub', 'LinkedIn', 'Dribbble'].map(s => (
+            {['LinkedIn', 'GitHub'].map(s => (
               <a key={s} href="#" style={{ background: T.surface, border: `1px solid ${T.border}`, borderRadius: '8px', padding: '8px 14px', fontFamily: "'DM Mono',monospace", fontSize: '11px', color: T.textDim, textDecoration: 'none', transition: 'all .25s' }}
                 onMouseEnter={e => { e.currentTarget.style.borderColor = T.mint; e.currentTarget.style.color = T.mint; }}
                 onMouseLeave={e => { e.currentTarget.style.borderColor = T.border; e.currentTarget.style.color = T.textDim; }}>

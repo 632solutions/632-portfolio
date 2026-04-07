@@ -40,7 +40,7 @@ export default function Stack() {
         </div>
 
         {/* Chips */}
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.75rem', justifyContent: 'center', minHeight: '80px' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '.75rem', justifyContent: 'center' }}>
           {STACK[active].map((tech, i) => (
             <span key={tech + active} style={{
               background: T.surface, border: `1px solid ${T.mint}28`,

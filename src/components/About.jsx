@@ -25,10 +25,11 @@ export default function About() {
             <SectionLabel>About Us</SectionLabel>
             <SectionHeading>One Team.<br /><GradText>Complete Solution.</GradText></SectionHeading>
             <p style={{ fontSize: '16px', color: T.textMid, lineHeight: 1.9, marginBottom: '1.4rem' }}>
-              We are <strong style={{ color: T.coral }}>6:32 Solutions</strong> — a collaborative team of designers, engineers, and project managers building scalable, user-centered digital products.
+              <strong style={{ color: T.coral }}>6:32 Solutions</strong> is a dedicated web design and development team focused on building modern, scalable, and high-performing web solutions for businesses and startups.
             </p>
-            <p style={{ fontSize: '16px', color: T.textMid, lineHeight: 1.9, marginBottom: '2rem' }}>
-              Clients don't need to assemble separate freelancers. From design to deployment and QA, we handle the full lifecycle as one complete unit.
+            <p style={{ fontSize: '16px', color: T.textMid, lineHeight: 1.9, marginBottom: '1.4rem' }}>We combine thoughtful UI/UX design with solid frontend and backend engineering to create websites, web applications, and systems that are fast, reliable, and aligned with real business needs.
+            </p>
+            <p style={{ fontSize: '16px', color: T.textMid, lineHeight: 1.9, marginBottom: '2rem' }}>From initial concept and interface design to development, testing, and deployment, we operate as a unified team—delivering complete solutions without the need to coordinate multiple freelancers.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
               {['Full-Cycle Dev', 'Agile Process', 'On-Time Delivery', 'Startup Friendly', 'AI-Ready'].map((t, i) => (

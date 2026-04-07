@@ -98,16 +98,16 @@ export default function Hero({ scrollTo }) {
             </div>
 
             <div style={{ animation: 'hUp .7s .1s ease both' }}>
-              <h1 style={{ margin: 0, fontFamily: "'Syne',sans-serif", fontWeight: 800, lineHeight: 1.05, color: T.text, fontSize: 'clamp(38px, 5.5vw, 76px)' }}>
-                We Build<br />
-                <GradText>Digital Products</GradText><br />
-                That Matter
+              <h1 style={{ margin: 0, fontFamily: "'Syne',sans-serif", fontWeight: 800, lineHeight: 1.05, color: T.text, fontSize: 'clamp(28px, 4vw, 56px)' }}>
+                Engineering<br />
+                <GradText>Web Solutions</GradText><br />
+                That Are Fast, Scalable, and User-Focused
               </h1>
             </div>
 
             <div style={{ animation: 'hUp .7s .2s ease both' }}>
               <p style={{ margin: 0, fontSize: '17px', lineHeight: 1.85, color: T.textMid, maxWidth: '460px' }}>
-                <strong style={{ color: T.text, fontFamily: "'Syne',sans-serif" }}>6:32 Solutions</strong> — a complete development team turning your vision into scalable, user-centered digital products. No assembly required.
+                <strong style={{ color: T.text, fontFamily: "'Syne',sans-serif" }}>6:32 Solutions</strong> — A complete web design and development team building scalable, high-performance solutions—from idea to deployment.
               </p>
             </div>
 
@@ -136,7 +136,7 @@ export default function Hero({ scrollTo }) {
 
             {/* Stats */}
             <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', animation: 'hUp .7s .4s ease both', paddingTop: '0.5rem' }}>
-              {[['6+','Team Members'],['7','Disciplines'],['20+','Technologies'],['100%','Full-Cycle']].map(([n, l]) => (
+              {[['6+','Project Delivery Rate'],['7','Disciplines'],['20+','Technologies'],['100%','Full-Cycle']].map(([n, l]) => (
                 <div key={l}>
                   <div style={{
                     fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: '26px',

@@ -15,12 +15,14 @@ function TeamCard({ member, index }) {
   const [hovered, setHovered] = useState(false)
   const col = isDark ? member.colorDark : member.colorLight
   const rgb = hexToRgb(col)
+  const getArrowColor = () => isDark ? member.colorDark : member.colorLight
 
   return (
     <div ref={ref} style={{ opacity: inView ? 1 : 0, transform: inView ? 'none' : 'translateY(40px)', transition: `all .65s ${index * .09}s ease` }}>
       <div
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
+        onClick={() => window.open(member.link, '_blank')}
         style={{
           background: hovered ? `rgba(${rgb},0.06)` : T.surface,
           border: `1px solid ${hovered ? `rgba(${rgb},0.38)` : T.border}`,
@@ -28,11 +30,18 @@ function TeamCard({ member, index }) {
           transition: 'all .4s ease',
           transform: hovered ? 'translateY(-7px)' : 'none',
           boxShadow: hovered ? `0 22px 55px rgba(${rgb},0.14)` : 'none',
-          position: 'relative', overflow: 'hidden', cursor: 'default',
+          position: 'relative', overflow: 'hidden', cursor: 'pointer',
         }}>
 
         {/* shimmer top bar */}
-        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '2px', background: `linear-gradient(90deg,transparent,${col},transparent)`, opacity: hovered ? 1 : 0, transition: 'opacity .4s' }} />
+        <div style={{ position: 'absolute', right: 0, top: 0, margin: '20px', color: hovered ? getArrowColor() : T.text }}>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
+          </svg>
+        </div>
+        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '2px', background: `linear-gradient(90deg,transparent,${col},transparent)`, opacity: hovered ? 1 : 0, transition: 'opacity .4s' }} 
+        />
+        
 
         {/* bg corner glow */}
         <div style={{ position: 'absolute', top: '-24px', right: '-24px', width: '90px', height: '90px', borderRadius: '50%', background: `rgba(${rgb},0.07)`, transition: 'transform .4s', transform: hovered ? 'scale(1.6)' : 'scale(1)' }} />
@@ -78,7 +87,7 @@ export default function Team() {
           <SectionLabel>The Team</SectionLabel>
           <SectionHeading center>Meet the <GradText>Builders</GradText></SectionHeading>
           <p style={{ fontSize: '16px', color: T.textMid, maxWidth: '500px', margin: '0 auto', lineHeight: 1.85 }}>
-            Six specialists. One mission. Exceptional digital products from end to end.
+            Six specialists. One mission. Exceptional web solutions from end to end.
           </p>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(320px,1fr))', gap: '1.4rem' }}>

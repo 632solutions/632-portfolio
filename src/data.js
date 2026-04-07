@@ -56,6 +56,7 @@ export const TEAM = [
     colorDark:  '#ff6b6b',
     colorLight: '#e85d4a',
     avatar: `${import.meta.env.BASE_URL}img/misty.png`,
+    link: 'https://msn02.github.io/portfolio-web/'
   },
   {
     id: 2,
@@ -67,6 +68,7 @@ export const TEAM = [
     colorDark:  '#4ecdc4',
     colorLight: '#2bb5ac',
     avatar: `${import.meta.env.BASE_URL}img/dio.png`,
+    link: 'https://dio-tayam.github.io/diogenes-tayam-portfolio/'
   },
   {
     id: 3,
@@ -78,6 +80,7 @@ export const TEAM = [
     colorDark:  '#ffd93d',
     colorLight: '#c49010',
     avatar: `${import.meta.env.BASE_URL}img/nerlin.png`,
+    link: 'https://nherlhin-portfolio.vercel.app/'
   },
   {
     id: 4,
@@ -89,6 +92,7 @@ export const TEAM = [
     colorDark:  '#74c0fc',
     colorLight: '#1a7fc4',
     avatar: `${import.meta.env.BASE_URL}img/rona.png`,
+    link: 'https://ronamay-0408.github.io/my-portfolio/'
   },
   {
     id: 5,
@@ -100,6 +104,7 @@ export const TEAM = [
     colorDark:  '#f9a8d4',
     colorLight: '#c0386a',
     avatar: `${import.meta.env.BASE_URL}img/hazel.png`,
+    link: 'https://hazel-portfolio-site.vercel.app/'
   },
   {
     id: 6,
@@ -111,6 +116,7 @@ export const TEAM = [
     colorDark:  '#6bcb77',
     colorLight: '#2d8f3a',
     avatar: `${import.meta.env.BASE_URL}img/alvin.png`,
+    link: 'https://alvinnario.vercel.app/'
   },
 ]
 
