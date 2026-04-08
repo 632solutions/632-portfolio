@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { STACK } from '../data.js'
 import { useTheme, useInView, SectionLabel, SectionHeading, GradText } from '../hooks.jsx'
 
-const CAT_ICONS = { Frontend: '🖥️', Backend: '⚙️', Frameworks: '🧱', Database: '🗄️', Tools: '🛠️' }
+const CAT_ICONS = { Frontend: '🖥️', Backend: '⚙️', Frameworks: '🧱', CMS: '🗂️', Database: '🗄️', Tools: '🛠️' }
 
 export default function Stack() {
   const { T } = useTheme()

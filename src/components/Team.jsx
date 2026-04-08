@@ -85,7 +85,7 @@ export default function Team() {
       <div style={{ maxWidth: '1200px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
         <div ref={ref} style={{ textAlign: 'center', marginBottom: '4rem', opacity: inView ? 1 : 0, transform: inView ? 'none' : 'translateY(30px)', transition: 'all .7s ease' }}>
           <SectionLabel>The Team</SectionLabel>
-          <SectionHeading center>Meet the <GradText>Builders</GradText></SectionHeading>
+          <SectionHeading center>Meet the <GradText>Developers</GradText></SectionHeading>
           <p style={{ fontSize: '16px', color: T.textMid, maxWidth: '500px', margin: '0 auto', lineHeight: 1.85 }}>
             Six specialists. One mission. Exceptional web solutions from end to end.
           </p>

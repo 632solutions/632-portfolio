@@ -171,7 +171,7 @@ export default function Contact() {
         {/* Info row */}
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '2.5rem', opacity: inView ? 1 : 0, transition: 'all .7s .1s ease' }}>
           {[
-            { icon: '📧', label: 'hello@632solutions.dev' },
+            { icon: '📧', label: '632solutions.co@gmail.com' },
             { icon: '💬', label: 'Response within 24hrs' },
             { icon: '🌏', label: 'Available Worldwide' },
           ].map(c => (
