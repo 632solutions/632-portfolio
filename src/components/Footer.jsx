@@ -1,4 +1,4 @@
-import { NAV_LINKS } from '../data.js'
+import { NAV_LINKS, SOCIAL_LINKS } from '../data.js'
 import { useTheme } from '../hooks.jsx'
 
 export default function Footer({ scrollTo }) {
@@ -25,11 +25,11 @@ export default function Footer({ scrollTo }) {
           </div>
 
           <div style={{ display: 'flex', gap: '.75rem' }}>
-            {['LinkedIn', 'GitHub'].map(s => (
-              <a key={s} href="#" style={{ background: T.surface, border: `1px solid ${T.border}`, borderRadius: '8px', padding: '8px 14px', fontFamily: "'DM Mono',monospace", fontSize: '11px', color: T.textDim, textDecoration: 'none', transition: 'all .25s' }}
+            {Object.entries(SOCIAL_LINKS).map(([name, url]) => (
+              <a key={name} href={url} target="_blank" rel="noopener noreferrer" style={{ background: T.surface, border: `1px solid ${T.border}`, borderRadius: '8px', padding: '8px 14px', fontFamily: "'DM Mono',monospace", fontSize: '11px', color: T.textDim, textDecoration: 'none', transition: 'all .25s' }}
                 onMouseEnter={e => { e.currentTarget.style.borderColor = T.mint; e.currentTarget.style.color = T.mint; }}
                 onMouseLeave={e => { e.currentTarget.style.borderColor = T.border; e.currentTarget.style.color = T.textDim; }}>
-                {s}
+                {name}
               </a>
             ))}
           </div>

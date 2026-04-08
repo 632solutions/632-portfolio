@@ -153,3 +153,8 @@ export const PROCESS = [
 
 // ─── NAV LINKS ────────────────────────────────────────────────────────────────
 export const NAV_LINKS = ['home', 'about', 'team', 'services', 'stack', 'process', 'contact']
+
+export const SOCIAL_LINKS = {
+  // LinkedIn: 'https://linkedin.com/company/632solutions',
+  GitHub: 'https://github.com/632solutions'
+}
