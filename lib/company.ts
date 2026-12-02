@@ -21,7 +21,7 @@ export const TEAM = [
     name: 'Nherlhin Guevarra',
     role: 'Web Developer',
     tag: 'Web Development',
-    bio: 'Web developer focused on structured, user-friendly applications for administrators and end users, using Laravel and Blade. His portfolio features university systems and an Iraya Energies product showcase, alongside growing skills in React and AI-assisted development.',
+    bio: 'Web developer focused on structured, user-friendly applications for administrators and end users, using Laravel and Blade. Her portfolio features university systems and an Iraya Energies product showcase, alongside growing skills in React and AI-assisted development.',
     skills: ['Laravel', 'Blade', 'PHP', 'React', 'Tailwind CSS', 'Alpine.js', 'Livewire', 'Nuxt.js'],
     avatar: `/team/nerlin.webp`,
     link: 'https://nherlhin-portfolio.vercel.app/'
