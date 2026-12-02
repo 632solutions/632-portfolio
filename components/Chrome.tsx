@@ -1,10 +1,8 @@
 "use client";
 
-import { Command, GitFork, Menu, Palette, X } from "lucide-react";
+import { Command, GitFork, Menu, Moon, Sun, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { github } from "../lib/company";
-import { BrandMark } from "./BrandMark";
-import { AnimatedThemeToggler } from "./magicui/AnimatedThemeToggler";
 
 export const links = [
   ["#about", "Studio"], ["#services", "Services"], ["#lab", "Lab"], ["#work", "Work"], ["#contact", "Contact"],
@@ -25,7 +23,6 @@ function ManilaClock() {
 
 export function Navigation() {
   const [dark, setDark] = useState(false);
-  const [palette, setPalette] = useState("pine");
   const [menu, setMenu] = useState(false);
   const [active, setActive] = useState("");
   const [query, setQuery] = useState("");
@@ -45,11 +42,6 @@ export function Navigation() {
     const isDark = storedTheme === "dark";
     setDark(isDark);
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
-    let storedPalette: string | null = null;
-    try { storedPalette = localStorage.getItem("632-palette"); } catch {}
-    const selectedPalette = ["pine", "ocean", "plum"].includes(storedPalette || "") ? storedPalette! : "pine";
-    setPalette(selectedPalette);
-    document.documentElement.dataset.palette = selectedPalette;
     const key = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
@@ -67,18 +59,11 @@ export function Navigation() {
     return () => { window.removeEventListener("keydown", key); observer.disconnect(); };
   }, []);
 
-  function applyTheme(theme: "light" | "dark") {
-    const nextDark = theme === "dark";
-    setDark(nextDark);
-    document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem("632-theme", theme); } catch {}
-  }
-  function togglePalette() {
-    const palettes = ["pine", "ocean", "plum"];
-    const next = palettes[(palettes.indexOf(palette) + 1) % palettes.length];
-    setPalette(next);
-    document.documentElement.dataset.palette = next;
-    try { localStorage.setItem("632-palette", next); } catch {}
+  function toggleTheme() {
+    const next = !dark;
+    setDark(next);
+    document.documentElement.dataset.theme = next ? "dark" : "light";
+    try { localStorage.setItem("632-theme", next ? "dark" : "light"); } catch {}
   }
   const hits = destinations.filter(([, title]) => title.toLowerCase().includes(query.trim().toLowerCase()));
   const consoleMatch = !query || "developer console".includes(query.trim().toLowerCase()) || query.trim() === "632";
@@ -88,15 +73,14 @@ export function Navigation() {
     <div className="scroll-progress" aria-hidden="true" />
     <header className="site-header">
       <div className="nav shell">
-        <a href="#home" className="brand" onClick={() => setMenu(false)}><BrandMark className="brand-mark" /><span>6:32<span> SOLUTIONS</span></span></a>
+        <a href="#home" className="brand" onClick={() => setMenu(false)}><img src="/mark.svg" width="35" height="35" alt="" /><span>6:32<span> SOLUTIONS</span></span></a>
         <nav className={menu ? "nav-links expanded" : "nav-links"} id="primary-nav" aria-label="Main navigation">
           {links.map(([href, label]) => <a key={href} href={href} aria-current={active === href ? "location" : undefined} onClick={() => setMenu(false)}>{label}</a>)}
         </nav>
         <div className="nav-tools">
           <ManilaClock />
           <button className="icon-button command-key" onClick={openPalette} aria-label="Open command palette" title="Command palette (Ctrl or Cmd + K)"><Command size={16} aria-hidden="true" /><span>K</span></button>
-          <AnimatedThemeToggler className="icon-button theme-toggle" theme={dark ? "dark" : "light"} onThemeChange={applyTheme} />
-          <button className="icon-button palette-toggle" onClick={togglePalette} aria-label={`Change color palette. Current palette: ${palette}`} title={`Color palette: ${palette}`}><Palette size={17} aria-hidden="true" /><span className="palette-swatch" data-palette-swatch={palette} /></button>
+          <button className="icon-button" onClick={toggleTheme} aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}>{dark ? <Sun size={18} aria-hidden="true" /> : <Moon size={17} aria-hidden="true" />}</button>
           <button className="icon-button menu-toggle" aria-expanded={menu} aria-controls="primary-nav" aria-label={menu ? "Close menu" : "Open menu"} onClick={() => setMenu(!menu)}>{menu ? <X size={20} /> : <Menu size={20} />}</button>
         </div>
       </div>

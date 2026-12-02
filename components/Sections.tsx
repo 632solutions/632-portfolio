@@ -5,7 +5,6 @@ import { motion, useReducedMotion } from "motion/react";
 import { useState } from "react";
 import { SERVICES, STACK, TEAM } from "../lib/company";
 import { stages } from "../lib/lab";
-import { BrandMark } from "./BrandMark";
 
 export function Heading({ label, title, description }: { label: string; title: string; description?: string }) {
   return <div className="section-heading"><p className="eyebrow"><span className="signal" /> {label}</p><h2>{title}</h2>{description && <p className="section-description">{description}</p>}</div>;
@@ -93,7 +92,7 @@ export function Technology() {
           return <line key={index} className="constellation-link" x1={200 + dx * inset} y1={180 + dy * inset} x2={x} y2={y} data-ring={point.ring} />;
         })}
       </svg>
-      <BrandMark className="constellation-mark" size={62} />
+      <img src="/mark.svg" alt="" width="62" height="62" />
       {groups.map(([group], index) => {
         const Icon = stackIcons[index];
         const position = stackPositions[index];
