@@ -1,4 +1,10 @@
 export default {
-  content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}'],
-  theme: { extend: { colors: { ink: 'var(--ink)', paper: 'var(--paper)', signal: 'var(--signal)' } } },
-};
+  darkMode: 'class',
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+    "./node_modules/preline/dist/*.js"
+  ],
+  theme: { extend: {} },
+  plugins: [],
+}
