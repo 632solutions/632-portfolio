@@ -177,6 +177,7 @@ button:disabled { opacity: .6; cursor: default; }
 .icon-button { min-width: 38px; height: 38px; display: inline-flex; justify-content: center; align-items: center; gap: .23rem; border: 1px solid var(--line); border-radius: 5px; transition: background .2s; }
 .icon-button:hover { background: var(--soft); }
 .command-key { padding-inline: .45rem; font: .75rem var(--mono); }
+.command-key .command-search { display: none; }
 .menu-toggle { display: none; }
 .palette { width: min(32rem, 92vw); max-height: min(40rem, 84vh); background: var(--surface); border: 1px solid var(--line); color: var(--ink); padding: 0; border-radius: 12px; }
 .palette::backdrop { background: #10251bcc; }
@@ -464,6 +465,8 @@ input[type=checkbox] { accent-color: #315d49; }
   .team-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 740px) {
+  .command-key .command-shortcut { display: none; }
+  .command-key .command-search { display: block; }
   html { scroll-padding-top: 5rem; }
   .shell { width: calc(100% - 2rem); }
   .site-header { padding-block: .65rem; }
@@ -477,10 +480,9 @@ input[type=checkbox] { accent-color: #315d49; }
   .hero-grid { grid-template-columns: 1fr; gap: 1.6rem; padding-block: 2.4rem 1.1rem; }
   .hero-copy { padding: 0; }
   .hero h1 { font-size: clamp(3.5rem, 13vw, 6rem); }
-  .hero-visual { min-height: 0; aspect-ratio: 1.24; }
-  .orb-region { min-height: 0; }
+  .hero-visual { min-height: 0; }
   .orb-fallback { position: absolute; width: 83%; height: 115%; }
-  .team-emblem { width:100%; aspect-ratio:1.12; }
+  .team-emblem { width:min(100%, 560px); min-height: 280px; aspect-ratio:1.12; }
   .team-orbit-person { font-size:.59rem; }
   .team-orbit-person img { width:56px; }
   .team-emblem-center { padding:.75rem .95rem .8rem; }
@@ -507,7 +509,6 @@ input[type=checkbox] { accent-color: #315d49; }
   .nav-tools { gap: .28rem; }
   .nav-tools .icon-button { min-width: 34px; height: 34px; }
   .hero-rail > span { display: none; }
-  .hero-visual { aspect-ratio: 1.14; }
   .service-demo { min-height: 320px; }
   .principles { grid-template-columns: 1fr; }
   .principles > div,.principles > div:first-child { padding: .8rem 0; border-right: 0; }

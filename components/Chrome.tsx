@@ -1,6 +1,6 @@
 "use client";
 
-import { Command, GitFork, Menu, Palette, X } from "lucide-react";
+import { Command, GitFork, Menu, Palette, Search, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { github } from "../lib/company";
 import { BrandMark } from "./BrandMark";
@@ -94,7 +94,11 @@ export function Navigation() {
         </nav>
         <div className="nav-tools">
           <ManilaClock />
-          <button className="icon-button command-key" onClick={openPalette} aria-label="Open command palette" title="Command palette (Ctrl or Cmd + K)"><Command size={16} aria-hidden="true" /><span>K</span></button>
+          <button className="icon-button command-key" onClick={openPalette} aria-label="Open command palette" title="Command palette (Ctrl or Cmd + K)">
+            <Command className="command-shortcut" size={16} aria-hidden="true" />
+            <span className="command-shortcut">K</span>
+            <Search className="command-search" size={16} aria-hidden="true" />
+          </button>
           <AnimatedThemeToggler className="icon-button theme-toggle" theme={dark ? "dark" : "light"} onThemeChange={applyTheme} />
           <button className="icon-button palette-toggle" onClick={togglePalette} aria-label={`Change color palette. Current palette: ${palette}`} title={`Color palette: ${palette}`}><Palette size={17} aria-hidden="true" /><span className="palette-swatch" data-palette-swatch={palette} /></button>
           <button className="icon-button menu-toggle" aria-expanded={menu} aria-controls="primary-nav" aria-label={menu ? "Close menu" : "Open menu"} onClick={() => setMenu(!menu)}>{menu ? <X size={20} /> : <Menu size={20} />}</button>
